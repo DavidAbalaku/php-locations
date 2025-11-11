@@ -1,0 +1,23 @@
+{
+  "name": "rence/php-locations",
+  "description": "A pure PHP package for working with Countries, Cities, Areas, Languages and Currencies data",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "PhpLocations\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Rence"
+    }
+  ],
+  "require": {
+    "php": "^8.2"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.0"
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
